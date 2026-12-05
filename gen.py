@@ -204,7 +204,7 @@ PINS = [(470,868,"1"),(612,922,"2"),(398,838,"3"),(402,846,"4"),(432,872,"5"),(3
 for px, py, n in PINS:
     d.ellipse([px-10, py-10, px+10, py+10], fill=RED, outline=(255,255,255), width=2)
     text(px, py-7, n, B(10), (255,255,255), "ma")
-text(mx0 + 10, my1 - 19, "1 Hormuz CLAIM · 2 Papua · 3 Sarov · 4 Ukraine · 5 Gaza · 6 Transcript · 7 Jobs · 8 RBI · 9 BTC · 10 OpenAI · 11 Yoon · 12 Sub · 13 Saudi", R(9), (40, 60, 80))
+text(mx0 + 10, my1 - 19, "1 Hormuz CLAIM · 2 Papua · 3 Sarov · 4 Ukraine · 5 Gaza · 6 Transcript · 7 Jobs · 8 RBI · 9 BTC · 10 OpenAI · 11 Yoon · 12 Sub · 13 Saudi", R(8), (40, 60, 80))
 
 # ---------- ALSO right column: 28 short stories ----------
 ALSO = [
